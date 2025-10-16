@@ -1,0 +1,14 @@
+
+body { font-family: Arial; background: #21232a; color: #f8f8f8; }
+#app { max-width: 800px; margin: 40px auto; background: #232533; padding: 24px; border-radius: 12px; }
+h1 { text-align: center; }
+h2 { color: #00ff88; margin-top: 32px; }
+table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+th, td { padding: 8px; border-bottom: 1px solid #555; }
+th { background: #333; color: #00ff88; }
+.red { color: #ff4444; font-weight: bold; }
+.green { color: #00ff88; font-weight: bold; }
+#summary > div { margin: 12px 0; font-size: 1.15em; }
+button { background: #00ff88; color: #232533; border: none; padding: 4px 16px; border-radius: 5px; cursor: pointer; }
+#tradeForm input, #tradeForm select { padding: 5px; margin: 0 4px 8px 0; }
+#tradeForm button { margin-top: 10px; }
